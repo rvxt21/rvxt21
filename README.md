@@ -3,7 +3,7 @@
 ## Languages 
 
 - **Ukrainian** – Native
-- **Polish** – Pre-Intermediate(A2)
+- **Polish** – Intermediate(B1)
 - **English** – Upper-Intermediate (B2)
 
 ## My Skill Set  
